@@ -1,6 +1,6 @@
 # Entrega 1
-[Entrevista 1](https://drive.google.com/open?id=0B07RoEF5e9ipbjlBbTRYRW50UWs)
+[Entrevista 1-Reentrega](https://drive.google.com/open?id=0B07RoEF5e9ipY2tlUEFhSmtFMGM)
 
-[Entrevista 2](https://drive.google.com/open?id=0B07RoEF5e9ipT2ZVMFpORk1pbkk)
+[Entrevista 2-Reentrega](https://drive.google.com/open?id=0B07RoEF5e9ipazFKYzJnbGtsdFk)
 
-[SRS](https://drive.google.com/open?id=0B_BqG4d2HWAuS2d4YkFKTUR6UlE)
+[SRS-Reentrega](https://drive.google.com/open?id=0B07RoEF5e9ipWWI3Snc2TlNfTVE)
