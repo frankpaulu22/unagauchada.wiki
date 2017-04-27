@@ -6,5 +6,5 @@
 [SRS-Reentrega](https://drive.google.com/open?id=0B07RoEF5e9ipWWI3Snc2TlNfTVE)
 
 
-#Entrega 2
-[DER](Agregar el url)
+# Entrega 2
+[DER](Agregar url)
