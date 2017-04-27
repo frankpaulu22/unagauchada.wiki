@@ -7,4 +7,4 @@
 
 
 # Entrega 2
-[DER](Agregar url)
+[DER](https://drive.google.com/open?id=0B9J135Jgqyc0WTFVZW90RWpmNDg)
