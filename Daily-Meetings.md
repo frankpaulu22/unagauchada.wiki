@@ -10,6 +10,6 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por DP Prog
 
 * [Daily Meeting 4](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-4)
  
-# Scrum 1 - Diaz Lighuen
+# Scrum 2 - Diaz Lighuen
 
 # Scrum 3 -
