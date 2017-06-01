@@ -1,4 +1,4 @@
-# Bienvenido a la Wiki de unagauchada
+# Bienvenido a la Wiki de gauchadas.com
 
 En esta wiki se muestra toda la documentación referida al desarrollo del sistema "unagauchada".
 
