@@ -4,7 +4,7 @@
 
 ### ¿Qué se hizo?
 
-Se realizo la muestra del producto a los clientes para establecer posibles mejores y fallos.
+Se realizo la muestra del producto a los clientes para establecer posibles mejoras y fallos.
 
 ### ¿Qué problemas hubo?
 
@@ -22,7 +22,7 @@ Se realizo la muestra del producto a los clientes para establecer posibles mejor
 
 ### ¿Qué problemas hubo?
 
-Ninguno.
+El detalle de las gauchadas estaba falto de datos a mostrar.
 
 ### ¿Qué vas a hacer?
 
