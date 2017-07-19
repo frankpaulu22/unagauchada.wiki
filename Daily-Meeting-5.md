@@ -4,26 +4,26 @@
 
 ### ¿Qué se hizo?
 
-Se realizaron modificaciones en la parte de compra de creditos.
+La planificacion del segundo sprint.
 
 ### ¿Qué problemas hubo?
 
-Complicaciones al limitar el vencimiento de la tarjeta de credito a solo mes y año.
+Ninguno.
 
 ### ¿Qué vas a hacer?
 
-Establecer dos select para el vencimiento.
+Establecer que historias de la pila desarrollara cada integrante.
 
 # Franco Paullucci
 
 ### ¿Qué se hizo?
 
-Se implemento el filtro de gauchadas en la pagina principal.
+La planificacion conjunta del segundo sprint.
 
 ### ¿Qué problemas hubo?
 
-Problemas al implementar jquery para que las opciones del filtro se vallan actualizando.
+Ninguno.
 
 ### ¿Qué vas a hacer?
 
-Averiguar como hacer para que se actualize el filtro cada vez que se seleccione una opcion sin usar jquery.
+Esperar que el scrum master indique como proceder.
