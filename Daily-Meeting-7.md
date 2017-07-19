@@ -4,26 +4,26 @@
 
 ### ¿Qué se hizo?
 
-La planificacion del segundo sprint.
+Se actualizo la base de datos y se agregaron dos tablas mas.
 
 ### ¿Qué problemas hubo?
 
-Ninguno.
+No se realiza correctamente el llamado a las nuevas tablas en la pagina.
 
 ### ¿Qué vas a hacer?
 
-Establecer que historias de la pila desarrollara cada integrante.
+Averiguar cual es el error y como repararlo.
 
 # Franco Paullucci
 
 ### ¿Qué se hizo?
 
-La planificacion conjunta del segundo sprint.
+Se realizo un pull desde github  para actualizar la git local y tratar de resolver posibles fallas en el codigo.
 
 ### ¿Qué problemas hubo?
 
-Ninguno.
+La conexion con la base de datos no se realiza correctamente.
 
 ### ¿Qué vas a hacer?
 
-Esperar que el scrum master indique como proceder.
+Buscar conjuntamente con Liguhen donde se encuentra el error.
