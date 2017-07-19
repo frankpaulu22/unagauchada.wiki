@@ -18,4 +18,16 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por DP Prog
 
 * [Daily Meeting 7](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-7)
 
+* [Daily Meeting 8](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-8)
+
+* [Daily Meeting 9](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-9)
+
+* [Daily Meeting 10](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-10)
+
+* [Daily Meeting 11](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-11)
+
+* [Daily Meeting 12](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-12)
+
+* [Daily Meeting 13](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-13)
+
 # Scrum 3 -
