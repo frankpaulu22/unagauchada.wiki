@@ -26,4 +26,4 @@ Problemas con la baja de gauchadas.
 
 ### ¿Qué vas a hacer?
 
-Investigar a fode el tema de borrado fisico y logico en base de datos.
+Investigar a fodo el tema de borrado fisico y logico en base de datos.
