@@ -26,8 +26,8 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por DP Prog
 
 * [Daily Meeting 11](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-11)
 
+# Scrum 3 -
+
 * [Daily Meeting 12](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-12)
 
 * [Daily Meeting 13](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-13)
-
-# Scrum 3 -
