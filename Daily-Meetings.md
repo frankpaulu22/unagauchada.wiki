@@ -31,3 +31,7 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por DP Prog
 * [Daily Meeting 12](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-12)
 
 * [Daily Meeting 13](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-13)
+
+* [Daily Meeting 14](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-14)
+
+* [Daily Meeting 15](https://github.com/frankpaulu22/unagauchada/wiki/Daily-Meeting-15)
